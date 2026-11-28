@@ -1,0 +1,7 @@
+# Normalise line endings of text files.
+* text=auto eol=lf
+
+# The raw data is kept byte-for-byte as it was published.
+data/raw/*.csv -text
+*.pdf binary
+*.keras binary
