@@ -1,0 +1,338 @@
+{
+  "target": "BCH-USD",
+  "horizon_minutes": 3,
+  "seq_len": 60,
+  "periods": {
+    "train": {
+      "first": "2018-06-14T10:32:00+00:00",
+      "last": "2018-08-04T00:05:00+00:00",
+      "windows": 71090,
+      "positive_rate": 0.42880855253903505
+    },
+    "validation": {
+      "first": "2018-08-04T01:08:00+00:00",
+      "last": "2018-08-14T20:21:00+00:00",
+      "windows": 9800,
+      "positive_rate": 0.4107142857142857
+    },
+    "test": {
+      "first": "2018-08-14T21:24:00+00:00",
+      "last": "2018-08-25T16:37:00+00:00",
+      "windows": 14868,
+      "positive_rate": 0.43045466774280333
+    }
+  },
+  "training_windows_used": 60968,
+  "validation": {
+    "lstm": {
+      "n": 9800,
+      "positive_rate": 0.4107142857142857,
+      "predicted_positive_rate": 0.4933673469387755,
+      "accuracy": 0.5751020408163265,
+      "balanced_accuracy": 0.5763523433088651,
+      "roc_auc": 0.6008471081713318,
+      "log_loss": 0.676056410305557,
+      "true_positive": 2348,
+      "true_negative": 3288,
+      "false_positive": 2487,
+      "false_negative": 1677
+    },
+    "logistic_regression": {
+      "n": 9800,
+      "positive_rate": 0.4107142857142857,
+      "predicted_positive_rate": 0.42653061224489797,
+      "accuracy": 0.5721428571428572,
+      "balanced_accuracy": 0.5609674383587426,
+      "roc_auc": 0.5846113522088677,
+      "log_loss": 0.6846465320683366,
+      "true_positive": 2006,
+      "true_negative": 3601,
+      "false_positive": 2174,
+      "false_negative": 2019
+    },
+    "momentum": {
+      "n": 9800,
+      "positive_rate": 0.4107142857142857,
+      "predicted_positive_rate": 0.5510204081632653,
+      "accuracy": 0.46214285714285713,
+      "balanced_accuracy": 0.4703067946546208,
+      "roc_auc": 0.482575483315856,
+      "log_loss": 0.7983614661290449,
+      "true_positive": 2077,
+      "true_negative": 2452,
+      "false_positive": 3323,
+      "false_negative": 1948
+    },
+    "majority": {
+      "n": 9800,
+      "positive_rate": 0.4107142857142857,
+      "predicted_positive_rate": 0.0,
+      "accuracy": 0.5892857142857143,
+      "balanced_accuracy": 0.5,
+      "roc_auc": 0.5,
+      "log_loss": 0.6777883287179871,
+      "true_positive": 0,
+      "true_negative": 5775,
+      "false_positive": 0,
+      "false_negative": 4025
+    }
+  },
+  "validation_by_day": [
+    {
+      "day": "2018-08-04",
+      "windows": 1260,
+      "roc_auc": {
+        "lstm": 0.6570273728087824,
+        "logistic_regression": 0.5960240814684125,
+        "momentum": 0.5063969624745926,
+        "majority": 0.5
+      }
+    },
+    {
+      "day": "2018-08-05",
+      "windows": 1440,
+      "roc_auc": {
+        "lstm": 0.5686156383410957,
+        "logistic_regression": 0.5778104240929807,
+        "momentum": 0.48865963080753594,
+        "majority": 0.5
+      }
+    },
+    {
+      "day": "2018-08-06",
+      "windows": 1293,
+      "roc_auc": {
+        "lstm": 0.6074833316747935,
+        "logistic_regression": 0.5990795103990447,
+        "momentum": 0.4832570405015424,
+        "majority": 0.5
+      }
+    },
+    {
+      "day": "2018-08-10",
+      "windows": 400,
+      "roc_auc": {
+        "lstm": 0.5531990641847218,
+        "logistic_regression": 0.553580510629641,
+        "momentum": 0.4695478588139559,
+        "majority": 0.5
+      }
+    },
+    {
+      "day": "2018-08-11",
+      "windows": 1440,
+      "roc_auc": {
+        "lstm": 0.584728216230111,
+        "logistic_regression": 0.5794967777954055,
+        "momentum": 0.4552787322447389,
+        "majority": 0.5
+      }
+    },
+    {
+      "day": "2018-08-12",
+      "windows": 1305,
+      "roc_auc": {
+        "lstm": 0.6233708048224178,
+        "logistic_regression": 0.583886780518659,
+        "momentum": 0.4501262626262626,
+        "majority": 0.5
+      }
+    },
+    {
+      "day": "2018-08-13",
+      "windows": 1440,
+      "roc_auc": {
+        "lstm": 0.5974627691190068,
+        "logistic_regression": 0.6059222691850482,
+        "momentum": 0.4900256736230353,
+        "majority": 0.5
+      }
+    },
+    {
+      "day": "2018-08-14",
+      "windows": 1222,
+      "roc_auc": {
+        "lstm": 0.5836428804170739,
+        "logistic_regression": 0.5743401759530792,
+        "momentum": 0.5106834473769958,
+        "majority": 0.5
+      }
+    }
+  ],
+  "test": {
+    "lstm": {
+      "n": 14868,
+      "positive_rate": 0.43045466774280333,
+      "predicted_positive_rate": 0.5408259348937315,
+      "accuracy": 0.5736481033091203,
+      "balanced_accuracy": 0.580891554971658,
+      "roc_auc": 0.6111382926901275,
+      "log_loss": 0.6765595013088427,
+      "true_positive": 4051,
+      "true_negative": 4478,
+      "false_positive": 3990,
+      "false_negative": 2349
+    },
+    "logistic_regression": {
+      "n": 14868,
+      "positive_rate": 0.43045466774280333,
+      "predicted_positive_rate": 0.44558783965563625,
+      "accuracy": 0.5729755178907722,
+      "balanced_accuracy": 0.5666976411195088,
+      "roc_auc": 0.5890885724196977,
+      "log_loss": 0.6833385122267555,
+      "true_positive": 3338,
+      "true_negative": 5181,
+      "false_positive": 3287,
+      "false_negative": 3062
+    },
+    "momentum": {
+      "n": 14868,
+      "positive_rate": 0.43045466774280333,
+      "predicted_positive_rate": 0.5661151466236212,
+      "accuracy": 0.4929378531073446,
+      "balanced_accuracy": 0.5021759491615494,
+      "roc_auc": 0.5244311488840341,
+      "log_loss": 0.776542943658804,
+      "true_positive": 3639,
+      "true_negative": 3690,
+      "false_positive": 4778,
+      "false_negative": 2761
+    },
+    "majority": {
+      "n": 14868,
+      "positive_rate": 0.43045466774280333,
+      "predicted_positive_rate": 0.0,
+      "accuracy": 0.5695453322571966,
+      "balanced_accuracy": 0.5,
+      "roc_auc": 0.5,
+      "log_loss": 0.6834481703039751,
+      "true_positive": 0,
+      "true_negative": 8468,
+      "false_positive": 0,
+      "false_negative": 6400
+    }
+  },
+  "test_by_day": [
+    {
+      "day": "2018-08-14",
+      "windows": 156,
+      "roc_auc": {
+        "lstm": 0.6686480978260869,
+        "logistic_regression": 0.6214334239130433,
+        "momentum": 0.5339673913043479,
+        "majority": 0.5
+      }
+    },
+    {
+      "day": "2018-08-15",
+      "windows": 1440,
+      "roc_auc": {
+        "lstm": 0.6077089497938394,
+        "logistic_regression": 0.5719970894979384,
+        "momentum": 0.4963288867329614,
+        "majority": 0.5
+      }
+    },
+    {
+      "day": "2018-08-16",
+      "windows": 1440,
+      "roc_auc": {
+        "lstm": 0.5819690274077929,
+        "logistic_regression": 0.5804196211526961,
+        "momentum": 0.493565498334097,
+        "majority": 0.5
+      }
+    },
+    {
+      "day": "2018-08-17",
+      "windows": 1440,
+      "roc_auc": {
+        "lstm": 0.6254873176838689,
+        "logistic_regression": 0.6065482379402738,
+        "momentum": 0.5520525695458517,
+        "majority": 0.5
+      }
+    },
+    {
+      "day": "2018-08-18",
+      "windows": 1440,
+      "roc_auc": {
+        "lstm": 0.610344780163107,
+        "logistic_regression": 0.590391578633021,
+        "momentum": 0.5566837134644816,
+        "majority": 0.5
+      }
+    },
+    {
+      "day": "2018-08-19",
+      "windows": 1356,
+      "roc_auc": {
+        "lstm": 0.6059620487165903,
+        "logistic_regression": 0.5687618332316262,
+        "momentum": 0.5552157867324745,
+        "majority": 0.5
+      }
+    },
+    {
+      "day": "2018-08-20",
+      "windows": 1376,
+      "roc_auc": {
+        "lstm": 0.5970140300739315,
+        "logistic_regression": 0.5907670159367415,
+        "momentum": 0.5117431440305238,
+        "majority": 0.5
+      }
+    },
+    {
+      "day": "2018-08-21",
+      "windows": 1378,
+      "roc_auc": {
+        "lstm": 0.6164631032428292,
+        "logistic_regression": 0.5961698867988765,
+        "momentum": 0.5132958124095668,
+        "majority": 0.5
+      }
+    },
+    {
+      "day": "2018-08-22",
+      "windows": 1440,
+      "roc_auc": {
+        "lstm": 0.6076115907975312,
+        "logistic_regression": 0.5693524635675258,
+        "momentum": 0.4989679812667477,
+        "majority": 0.5
+      }
+    },
+    {
+      "day": "2018-08-23",
+      "windows": 1304,
+      "roc_auc": {
+        "lstm": 0.6171634508922162,
+        "logistic_regression": 0.6037479650462473,
+        "momentum": 0.5305370817850651,
+        "majority": 0.5
+      }
+    },
+    {
+      "day": "2018-08-24",
+      "windows": 1316,
+      "roc_auc": {
+        "lstm": 0.5965201732239556,
+        "logistic_regression": 0.5679888678284848,
+        "momentum": 0.518832861392698,
+        "majority": 0.5
+      }
+    },
+    {
+      "day": "2018-08-25",
+      "windows": 782,
+      "roc_auc": {
+        "lstm": 0.6032205754264713,
+        "logistic_regression": 0.5816792595792292,
+        "momentum": 0.49731618714460724,
+        "majority": 0.5
+      }
+    }
+  ]
+}

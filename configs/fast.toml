@@ -1,0 +1,10 @@
+# A smaller network for a quick look on a laptop CPU (a few minutes).
+# Everything not listed here keeps the defaults of configs/default.toml.
+
+[model]
+lstm_units = [64, 64]
+
+[train]
+epochs = 5
+batch_size = 256
+patience = 2

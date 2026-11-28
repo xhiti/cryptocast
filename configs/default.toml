@@ -1,0 +1,29 @@
+# The reference experiment: will BTC-USD close higher three minutes from now?
+# Every key is optional; anything left out falls back to the value shown here.
+
+[data]
+directory = "data/raw"
+pairs = ["BTC-USD", "ETH-USD", "LTC-USD", "BCH-USD"]   # all of them feed the model
+target = "BTC-USD"                                     # the one being predicted
+max_gap_minutes = 5      # carry the last price over at most this many empty minutes
+
+[task]
+seq_len = 60             # minutes of history per window
+horizon = 3              # minutes ahead
+
+[split]                  # taken from the end of the timeline, in time order
+validation = 0.15
+test = 0.15
+
+[model]
+lstm_units = [128, 128, 128]
+dense_units = 32
+dropout = 0.2
+
+[train]
+epochs = 10
+batch_size = 64
+learning_rate = 0.001
+patience = 3             # stop after this many epochs without a better validation AUC
+balance = "undersample"  # equalise the classes of the training windows; or "none"
+seed = 42

@@ -1,0 +1,38 @@
+{
+  "data": {
+    "directory": "data/raw",
+    "pairs": [
+      "BTC-USD",
+      "ETH-USD",
+      "LTC-USD",
+      "BCH-USD"
+    ],
+    "target": "LTC-USD",
+    "max_gap_minutes": 5
+  },
+  "task": {
+    "seq_len": 60,
+    "horizon": 3
+  },
+  "split": {
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "model": {
+    "lstm_units": [
+      128,
+      128,
+      128
+    ],
+    "dense_units": 32,
+    "dropout": 0.2
+  },
+  "train": {
+    "epochs": 10,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "patience": 3,
+    "balance": "undersample",
+    "seed": 42
+  }
+}
